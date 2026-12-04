@@ -1,4 +1,6 @@
 
+- 🖊️ **[Risker-Gonzalez](https://github.com/jgaragorry/jgaragorry/issues/13)** dice: *"Saludos, garcias por el contenido muy completo "* (4/12/2026)
+
 - 🖊️ **[tepedroza](https://github.com/jgaragorry/jgaragorry/issues/12)** dice: *"Buenos días profesor, conectando ya por aquí, esta tarde comienzo a darle información de los procesos que realice en los roombook, saludos"* (1/12/2026)
 
 - 🖊️ **[AlmaralesWar](https://github.com/jgaragorry/jgaragorry/issues/11)** dice: *"Agradezco la oportunidad de integrar estas tecnologias"* (14/4/2026)
